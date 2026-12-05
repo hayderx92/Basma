@@ -18,13 +18,13 @@ jobs:
         with:
           gradle-version: "8.14.3"
       - run: gradle assembleDebug
-      - run: cp app/build/outputs/apk/debug/app-debug.apk Masareef-Iran.apk
+      - run: cp app/build/outputs/apk/debug/app-debug.apk Hisab-AlSafra.apk
       - uses: actions/upload-artifact@v4
         with:
-          name: Masareef-Iran-apk
-          path: Masareef-Iran.apk
+          name: Hisab-AlSafra.apk
+          path: Hisab-AlSafra.apk
       - uses: softprops/action-gh-release@v2
         with:
           tag_name: iran-trip-v${{ github.run_number }}
-          name: مصاريف سفرة إيران v${{ github.run_number }}
-          files: Masareef-Iran.apk
+          name: حساب السفرة v${{ github.run_number }}
+          files: Hisab-AlSafra.apk
