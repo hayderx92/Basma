@@ -6,8 +6,8 @@ android {
         applicationId "com.hayder.masareef"
         minSdk 21
         targetSdk 35
-        versionCode 3
-        versionName "2.0"
+        versionCode 4
+        versionName "2.0.1"
     }
     signingConfigs {
         fixed { storeFile file('masareef.jks'); storePassword 'masareef123'; keyAlias 'masareef'; keyPassword 'masareef123' }
